@@ -1,0 +1,22 @@
+# Data & crawl
+vnstock>=3.2.0
+pandas>=2.0
+numpy>=1.26
+
+# Models
+statsmodels>=0.14       # ARIMA baseline
+lightgbm>=4.3,<4.7      # main ML model (4.7 has a Windows setfield crash)
+scikit-learn>=1.4
+torch>=2.2              # LSTM
+
+# Storage
+pyarrow>=15             # parquet for predictions/backtest artifacts
+
+# Backtest & viz
+plotly>=5.20
+
+# App
+streamlit>=1.35
+
+# Utils
+tqdm>=4.66

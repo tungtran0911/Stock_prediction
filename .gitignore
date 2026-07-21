@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data files
+data/*.db
+data/*.sqlite
+data/raw/
+data/interim/
+data/processed/
+
+# Models & prediction artifacts
+models/*.pkl
+models/*.pt
+models/*.joblib
+models/*.parquet
+
+# Logs & runs
+logs/
+mlruns/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
